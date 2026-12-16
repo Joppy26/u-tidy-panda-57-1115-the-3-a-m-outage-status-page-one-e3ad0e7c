@@ -25,8 +25,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
+// Second revision: the first line was calm but never apologised, and at
+// 3am calm without a sorry can read as glib. Adding ", sorry" costs seven
+// characters, funded by dropping the "and" before the refreshing clause.
+// Swapping "make us" for "help us" keeps the dry joke but stops it sounding
+// like the reader is being blamed for refreshing a page we broke.
 const entry =
-  "Down at 3am, not gone: we're awake and fixing it, your data is safe, updates every 15 minutes, and refreshing won't make us type faster.";
+  "Down at 3am, not gone, sorry: we're awake and fixing it, your data is safe, updates every 15 minutes, refreshing won't help us type faster.";
 
 if (entry.trim().length === 0 || entry.length > 140) {
   throw new Error(`entry must be 1 to 140 characters, got ${entry.length}`);
